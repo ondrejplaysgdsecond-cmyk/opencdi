@@ -203,7 +203,7 @@ To download OpenCDi, go to the [GitHub Releases](https://www.github.com/ondrejpl
 
 ### Building Standalone Executable
 ```bash
-git clone https://github.com/sigsantilio/opencdi.git
+git clone https://github.com/ondrejplaysgdsecond-cmyk/opencdi.git
 cd opencdi
 cargo build --release --bin opencdi
 ```
