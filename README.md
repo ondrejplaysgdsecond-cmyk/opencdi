@@ -12,6 +12,11 @@ The goal of the project is to accurately preserve and run the complete software 
 
 ---
 
+## Download
+To download OpenCDi, go to the [GitHub Releases](https://www.github.com/ondrejplaysgdsecond-cmyk/opencdi/releases) page.
+
+---
+
 ## What's New in Version 0.4.4
 
 - **DVC / Video CD (`CDI_VCD.APP`) End-of-Sequence Fix (#107)**:
